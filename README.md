@@ -9,7 +9,7 @@ A modern, responsive portfolio website showcasing frontend development skills an
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Features](#features)
 - [Technologies Used](#technologies-used)
@@ -23,7 +23,7 @@ A modern, responsive portfolio website showcasing frontend development skills an
 
 ---
 
-## ✨ Features
+## Features
 
 ### Core Features
 
@@ -48,7 +48,7 @@ A modern, responsive portfolio website showcasing frontend development skills an
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Frontend
 
@@ -70,7 +70,7 @@ A modern, responsive portfolio website showcasing frontend development skills an
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Projects/
@@ -100,7 +100,7 @@ Projects/
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 
@@ -138,7 +138,7 @@ Projects/
 
 ---
 
-## 💻 Usage
+## Usage
 
 ### Viewing the Portfolio
 
@@ -169,7 +169,7 @@ Projects/
 
 ---
 
-## 🎨 Customization
+## Customization
 
 ### Changing Colors
 
@@ -223,7 +223,7 @@ Edit the CSS variables in `style.css`:
 
 ---
 
-## 🌐 Browser Support
+## Browser Support
 
 | Browser | Version |
 | ------- | ------- |
@@ -243,7 +243,7 @@ Edit the CSS variables in `style.css`:
 
 ---
 
-## ⚡ Performance
+## Performance
 
 ### Optimization Techniques
 
@@ -278,7 +278,7 @@ Edit the CSS variables in `style.css`:
 
 ---
 
-## 📱 Responsive Breakpoints
+## Responsive Breakpoints
 
 ```css
 /* Large Screens */
@@ -300,7 +300,7 @@ Edit the CSS variables in `style.css`:
 
 ---
 
-## 🎯 Key Components
+## Key Components
 
 ### 1. Navigation Bar
 
@@ -331,7 +331,7 @@ Edit the CSS variables in `style.css`:
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -357,7 +357,7 @@ Edit the CSS variables in `style.css`:
 
 ---
 
-## 📄 File Descriptions
+## File Descriptions
 
 ### `index.html`
 
@@ -384,7 +384,7 @@ JavaScript functionality:
 
 ---
 
-## 🚀 Deployment
+## Deployment
 
 ### GitHub Pages
 
@@ -408,21 +408,21 @@ vercel
 
 ---
 
-## 📝 Best Practices Implemented
+## Best Practices Implemented
 
-- ✅ Semantic HTML5 elements
-- ✅ Accessible navigation with ARIA labels
-- ✅ Mobile-first responsive design
-- ✅ Performance-optimized animations
-- ✅ Cross-browser compatibility
-- ✅ SEO-friendly meta tags
-- ✅ Clean, maintainable code structure
-- ✅ CSS custom properties for theming
-- ✅ Progressive enhancement
+- Semantic HTML5 elements
+- Accessible navigation with ARIA labels
+- Mobile-first responsive design
+- Performance-optimized animations
+- Cross-browser compatibility
+- SEO-friendly meta tags
+- Clean, maintainable code structure
+- CSS custom properties for theming
+- Progressive enhancement
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 This is a personal portfolio project, but suggestions are welcome!
 
@@ -433,7 +433,7 @@ This is a personal portfolio project, but suggestions are welcome!
 
 ---
 
-## 📧 Contact
+## Contact
 
 **Daodu Destiny**
 
@@ -443,15 +443,15 @@ This is a personal portfolio project, but suggestions are welcome!
 
 ---
 
-## 📜 License
+## License
 
-Copyright © 2024 Daodu Destiny. All Rights Reserved.
+Copyright © 2025 Daodu Destiny. All Rights Reserved.
 
 This project is for personal portfolio use. Feel free to use the code structure as inspiration for your own portfolio, but please don't copy the content directly.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Fonts**: Google Fonts (Outfit, Inter)
 - **Icons**: Custom icon assets
@@ -460,7 +460,7 @@ This project is for personal portfolio use. Feel free to use the code structure 
 
 ---
 
-## 📊 Project Stats
+## Project Stats
 
 - **Lines of Code**: ~1,500
 - **Files**: 3 core files (HTML, CSS, JS)
@@ -471,10 +471,10 @@ This project is for personal portfolio use. Feel free to use the code structure 
 
 ---
 
-**Last Updated**: December 2024
+**Last Updated**: December 2025
 
 **Version**: 1.0.0
 
 ---
 
-Made with ❤️ by Daodu Destiny
+Made by Daodu Destiny
